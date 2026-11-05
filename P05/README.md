@@ -8,6 +8,8 @@ Escena en Unity 6 (URP) para **Google Cardboard**. El jugador recorre un terreno
 
  **Contenido de la entrega:** `CardboardRecoleccion.apk`, `README.md`, `Scripts/` (scripts de la escena y, en `Scripts/Editor/`, las herramientas de editor) y `capturas/`.
 
+ **Participantes:** Daniel Martínez Sopo | Guillermo López Concepción
+
 ---
 
 ## 1. Proyecto y SDK de Cardboard
